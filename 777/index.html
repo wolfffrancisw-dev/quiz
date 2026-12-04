@@ -196,7 +196,7 @@ function dipShow(){
   <div class="sg"><div>Le ${d}</div><div><span class="sig">Francis W. Wolff</span><br>l'auteur</div></div></div>
   <div class="noprint" style="margin-top:14px;display:grid;gap:10px;max-width:420px;margin-left:auto;margin-right:auto">
   <p style="text-align:center;margin:0;font-size:16px;color:#e9efff">Touchez « 🖨️ Imprimer » pour l'imprimer ou l'enregistrer en PDF.<br>${nb<10?'Gagne d\'autres badges : ton diplôme se met à jour tout seul !':'Bravo, tu as tous les badges !'}</p>
-  <div class="form" style="grid-template-columns:1fr auto;align-items:end"><input type="text" id="nn" maxlength="24" value="${esc(S.name||'')}" aria-label="Prénom"><button class="btn" id="nm">Changer</button></div></div>`;
+  <div class="form" style="grid-template-columns:1fr auto;align-items:end"><input type="text" id="nn" maxlength="24" value="${esc(S.name||'')}" aria-label="Prénom"><button class="btn" id="nm">Changer</button></div><div class="qbox" style="margin-top:6px;text-align:center"><div class="lbl" style="color:#0b3aa8;font-weight:800;letter-spacing:.12em">UN MOT POUR LES PARENTS</div><p style="font-size:17px;line-height:1.4;margin:6px 0 12px;text-wrap:balance">Votre enfant a aimé le livre ? Votre avis honnête sur Amazon, même en deux lignes, aide d\'autres familles à le trouver.</p><a class="btn y big" style="display:block;text-decoration:none;text-align:center" href="https://www.amazon.fr/review/create-review?asin=B0HPZZ2XMT" target="_blank" rel="noopener">⭐ Laisser mon avis</a></div></div>`;
   $('#back').onclick=home; $('#pr').onclick=()=>print();
   $('#nm').onclick=()=>{const n=$('#nn').value.trim();if(n){S.name=n.slice(0,24);save();dipShow()}};
   if(nb>=1)confetti(); scrollTo(0,0);
